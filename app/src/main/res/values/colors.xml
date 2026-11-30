@@ -1,0 +1,29 @@
+<resources>
+    <color name="glass_white_10">#1AFFFFFF</color>
+    <color name="glass_white_20">#33FFFFFF</color>
+    <color name="glass_white_30">#4DFFFFFF</color>
+    <color name="glass_white_50">#80FFFFFF</color>
+    <color name="glass_stroke">#66FFFFFF</color>
+    <color name="glass_dark_20">#33000000</color>
+    <color name="glass_dark_40">#66000000</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#CCFFFFFF</color>
+
+    <color name="orange_bg_start">#FFB0672A</color>
+    <color name="orange_bg_end">#FF6A2D12</color>
+    <color name="orange_accent">#FFFFA45B</color>
+
+    <color name="dark_orange_bg_start">#FF6B3317</color>
+    <color name="dark_orange_bg_end">#FF24100A</color>
+    <color name="dark_orange_accent">#FFFF8A3D</color>
+
+    <color name="light_bg_start">#FFF8EBDD</color>
+    <color name="light_bg_end">#FFE7C9A8</color>
+    <color name="light_accent">#FFFF8A3D</color>
+    <color name="light_text_primary">#FF2D1A12</color>
+    <color name="light_text_secondary">#AA2D1A12</color>
+
+    <color name="dark_bg_start">#FF24252B</color>
+    <color name="dark_bg_end">#FF101115</color>
+    <color name="dark_accent">#FFFFA45B</color>
+</resources>

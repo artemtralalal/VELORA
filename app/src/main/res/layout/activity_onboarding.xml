@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:id="@+id/root"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/onboarding_title"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:layout_marginTop="40dp"/>
+
+        <TextView
+            android:id="@+id/subtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/onboarding_subtitle"
+            android:textColor="@color/text_secondary"
+            android:gravity="center"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+
+        <LinearLayout
+            android:id="@+id/card"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/glass_card"
+            android:padding="20dp">
+
+            <LinearLayout android:id="@+id/stepName" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <EditText android:id="@+id/inputName" style="@style/GlassInput" android:hint="@string/name_hint" android:inputType="textPersonName"/>
+                <EditText android:id="@+id/inputSurname" style="@style/GlassInput" android:hint="@string/surname_hint" android:inputType="textPersonName" android:layout_marginTop="12dp"/>
+            </LinearLayout>
+
+            <LinearLayout android:id="@+id/stepBody" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <EditText android:id="@+id/inputWeight" style="@style/GlassInput" android:hint="@string/weight_hint" android:inputType="numberDecimal"/>
+                <EditText android:id="@+id/inputTarget" style="@style/GlassInput" android:hint="@string/target_weight_hint" android:inputType="numberDecimal" android:layout_marginTop="12dp"/>
+                <EditText android:id="@+id/inputHeight" style="@style/GlassInput" android:hint="@string/height_hint" android:inputType="numberDecimal" android:layout_marginTop="12dp"/>
+                <EditText android:id="@+id/inputAge" style="@style/GlassInput" android:hint="@string/age_hint" android:inputType="number" android:layout_marginTop="12dp"/>
+                <TextView android:id="@+id/teenNote" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:textSize="13sp" android:layout_marginTop="10dp" android:visibility="gone" android:text="@string/teen_safe_mode"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/stepIndicator"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="@color/text_secondary"
+            android:layout_marginTop="16dp"
+            android:text="1 / 2"/>
+
+        <Space android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+
+        <TextView
+            android:id="@+id/btnNext"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:background="@drawable/glass_button"
+            android:gravity="center"
+            android:text="@string/next"
+            android:textStyle="bold"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"/>
+    </LinearLayout>
+</FrameLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/tab_settings" android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="16dp" android:layout_marginTop="16dp">
+            <TextView android:text="@string/profile" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <TextView android:id="@+id/profileInfo" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+            <TextView android:id="@+id/btnEditProfile" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:gravity="center" android:text="@string/edit_profile" android:textColor="@color/text_primary" android:background="@drawable/glass_button" android:layout_marginTop="10dp"/>
+            <TextView android:id="@+id/btnAvatar" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:gravity="center" android:text="@string/choose_avatar" android:textColor="@color/text_primary" android:background="@drawable/glass_button" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="16dp" android:layout_marginTop="12dp">
+            <TextView android:text="@string/themes" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp" android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="10dp">
+                <TextView android:id="@+id/themeOrange" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:gravity="center" android:text="Оранж." android:textColor="@color/text_primary" android:background="@drawable/glass_button"/>
+                <TextView android:id="@+id/themeDarkOrange" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="6dp" android:gravity="center" android:text="Тёмн." android:textColor="@color/text_primary" android:background="@drawable/glass_button"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginTop="6dp">
+                <TextView android:id="@+id/themeLight" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:gravity="center" android:text="Светлая" android:textColor="@color/text_primary" android:background="@drawable/glass_button"/>
+                <TextView android:id="@+id/themeDark" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:layout_marginStart="6dp" android:gravity="center" android:text="Тёмная" android:textColor="@color/text_primary" android:background="@drawable/glass_button"/>
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="16dp" android:layout_marginTop="12dp">
+            <Switch android:id="@+id/swNotif" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/notifications" android:textColor="@color/text_primary"/>
+            <Switch android:id="@+id/swSounds" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sounds" android:textColor="@color/text_primary"/>
+            <Switch android:id="@+id/swAnim" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/animations" android:textColor="@color/text_primary"/>
+            <TextView android:id="@+id/btnBgSettings" android:layout_width="wrap_content" android:layout_height="40dp" android:paddingHorizontal="16dp" android:gravity="center" android:text="@string/open_settings" android:textColor="@color/text_primary" android:background="@drawable/glass_button" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="16dp" android:layout_marginTop="12dp" android:layout_marginBottom="24dp">
+            <TextView android:id="@+id/btnUpdateHistory" android:layout_width="match_parent" android:layout_height="44dp" android:gravity="center_vertical" android:text="@string/update_history" android:textColor="@color/text_primary"/>
+            <TextView android:id="@+id/btnReset" android:layout_width="match_parent" android:layout_height="44dp" android:gravity="center_vertical" android:text="@string/reset_data" android:textColor="#FFFF8080"/>
+            <TextView android:id="@+id/aboutText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

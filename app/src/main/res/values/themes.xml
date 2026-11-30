@@ -1,0 +1,29 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.FitGlass" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:windowBackground">@drawable/bg_orange</item>
+        <item name="colorPrimary">@color/orange_accent</item>
+        <item name="colorSecondary">@color/orange_accent</item>
+    </style>
+
+    <style name="Theme.FitGlass.Orange" parent="Theme.FitGlass">
+        <item name="android:windowBackground">@drawable/bg_orange</item>
+        <item name="colorPrimary">@color/orange_accent</item>
+    </style>
+    <style name="Theme.FitGlass.DarkOrange" parent="Theme.FitGlass">
+        <item name="android:windowBackground">@drawable/bg_dark_orange</item>
+        <item name="colorPrimary">@color/dark_orange_accent</item>
+    </style>
+    <style name="Theme.FitGlass.Light" parent="Theme.FitGlass">
+        <item name="android:windowBackground">@drawable/bg_light</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="colorPrimary">@color/light_accent</item>
+    </style>
+    <style name="Theme.FitGlass.Dark" parent="Theme.FitGlass">
+        <item name="android:windowBackground">@drawable/bg_dark</item>
+        <item name="colorPrimary">@color/dark_accent</item>
+    </style>
+</resources>

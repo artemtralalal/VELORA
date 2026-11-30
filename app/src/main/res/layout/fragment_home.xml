@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView android:id="@+id/greeting" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="28sp" android:textStyle="bold"/>
+        <TextView android:id="@+id/dateText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="4dp"/>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="18dp" android:layout_marginTop="20dp">
+            <TextView android:id="@+id/starsText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_primary" android:textSize="22sp" android:textStyle="bold"/>
+            <TextView android:id="@+id/goalText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="6dp"/>
+            <ProgressBar android:id="@+id/progressBar" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="10dp" android:layout_marginTop="14dp" android:max="100" android:progress="0" android:progressTint="#FFFFA45B" android:progressBackgroundTint="#44FFFFFF"/>
+            <TextView android:id="@+id/progressText" android:layout_width="wrap_content" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="18dp" android:layout_marginTop="16dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/activity_progress" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp"/>
+            <TextView android:id="@+id/activitySummary" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="8dp"/>
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/glass_card" android:orientation="vertical" android:padding="18dp" android:layout_marginTop="16dp" android:layout_marginBottom="24dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/recent_achievements" android:textColor="@color/text_primary" android:textStyle="bold" android:textSize="18sp"/>
+            <TextView android:id="@+id/achievementsText" android:layout_width="match_parent" android:layout_height="wrap_content" android:textColor="@color/text_secondary" android:layout_marginTop="8dp" android:text="Пока нет достижений — выполните первое упражнение!"/>
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
