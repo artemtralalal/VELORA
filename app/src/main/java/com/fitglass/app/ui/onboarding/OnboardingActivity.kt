@@ -32,7 +32,7 @@ class OnboardingActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         if (app.prefs.onboarded) { goMain(); return }
         b = ActivityOnboardingBinding.inflate(layoutInflater)
-        setContentView(b.root)
+        (b.root.parent as? android.view.ViewGroup)?.removeView(b.root); setContentView(b.root)
 
         b.inputAge.doAfterTextChanged {
             val age = it?.toString()?.toIntOrNull() ?: 18
