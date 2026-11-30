@@ -25,7 +25,7 @@ class MainActivity : AppCompatActivity() {
         ThemeHelper.apply(this, app.prefs.theme)
         super.onCreate(savedInstanceState)
         b = ActivityMainBinding.inflate(layoutInflater)
-        setContentView(b.root)
+        (b.root.parent as? android.view.ViewGroup)?.removeView(b.root); setContentView(b.root)
 
         b.pager.adapter = object : FragmentStateAdapter(this) {
             override fun getItemCount() = 5
