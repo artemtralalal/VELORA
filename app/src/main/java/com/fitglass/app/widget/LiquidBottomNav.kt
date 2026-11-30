@@ -16,8 +16,8 @@ import com.fitglass.app.R
 import kotlin.math.*
 
 class LiquidBottomNav @JvmOverloads constructor(
-    context: Context, attrs: AttributeSet? = null
-) : View(context, attrs) {
+    context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
+) : View(context, attrs, defStyleAttr) {
 
     interface OnTabSelected { fun onTabSelected(index: Int, fromUser: Boolean) }
 
@@ -103,6 +103,13 @@ class LiquidBottomNav @JvmOverloads constructor(
             addUpdateListener { stretch = it.animatedValue as Float; squash = 1f + (1f - stretch) * 0.25f; invalidate() }
             start()
         }
+    }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val desiredH = (76 * resources.displayMetrics.density).toInt()
+        val h = resolveSize(desiredH, heightMeasureSpec)
+        val w = resolveSize(suggestedMinimumWidth, widthMeasureSpec)
+        setMeasuredDimension(w, h)
     }
 
     override fun onDraw(canvas: Canvas) {
