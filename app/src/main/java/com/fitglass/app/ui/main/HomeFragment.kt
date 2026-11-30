@@ -22,6 +22,13 @@ class HomeFragment : Fragment() {
         return b.root
     }
 
+    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        app.db.achievementDao().observeRecent().observe(viewLifecycleOwner) { list ->
+            _b?.achievementsText?.text = if (list.isEmpty()) "Пока нет достижений — выполните первое упражнение!"
+            else list.take(3).joinToString("\n") { "• ${it.title} — ${it.description}" }
+        }
+    }
+
     override fun onResume() {
         super.onResume()
         render()
@@ -41,11 +48,6 @@ class HomeFragment : Fragment() {
         b.progressBar.progress = progress
         b.progressText.text = "Сегодня выполнено: $done из 5 упражнений"
         b.activitySummary.text = "Шаги к хорошему самочувствию каждый день. Продолжайте в своём темпе."
-
-        app.db.achievementDao().observeRecent().observe(viewLifecycleOwner) { list ->
-            b.achievementsText.text = if (list.isEmpty()) "Пока нет достижений — выполните первое упражнение!"
-            else list.take(3).joinToString("\n") { "• ${it.title} — ${it.description}" }
-        }
     }
 
     override fun onDestroyView() { _b = null; super.onDestroyView() }
