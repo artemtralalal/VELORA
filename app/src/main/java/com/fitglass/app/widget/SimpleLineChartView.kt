@@ -8,7 +8,9 @@ import com.fitglass.app.data.WeightEntry
 import kotlin.math.max
 import kotlin.math.min
 
-class SimpleLineChartView @JvmOverloads constructor(context: Context, attrs: AttributeSet? = null) : View(context, attrs) {
+class SimpleLineChartView @JvmOverloads constructor(
+    context: Context, attrs: AttributeSet? = null, defStyleAttr: Int = 0
+) : View(context, attrs, defStyleAttr) {
     private var entries: List<WeightEntry> = emptyList()
     private val linePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#FFFFA45B"); strokeWidth = dp(3f); style = Paint.Style.STROKE; strokeCap = Paint.Cap.ROUND }
     private val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { style = Paint.Style.FILL }
@@ -17,6 +19,11 @@ class SimpleLineChartView @JvmOverloads constructor(context: Context, attrs: Att
     private val textPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply { color = Color.parseColor("#CCFFFFFF"); textSize = dp(10f) }
 
     fun setEntries(list: List<WeightEntry>) { entries = list.sortedBy { it.timestamp }; invalidate() }
+
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        val desiredH = (220 * resources.displayMetrics.density).toInt()
+        setMeasuredDimension(resolveSize(suggestedMinimumWidth, widthMeasureSpec), resolveSize(desiredH, heightMeasureSpec))
+    }
 
     override fun onDraw(canvas: Canvas) {
         super.onDraw(canvas)
