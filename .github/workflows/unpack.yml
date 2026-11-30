@@ -14,10 +14,10 @@ jobs:
         run: |
           tar -xzf FitGlass-project.tar.gz
           shopt -s dotglob
-          mv FitGlass/* .
-          rmdir FitGlass
-          rm FitGlass-project.tar.gz
-          rm .github/workflows/unpack.yml
+          cp -a FitGlass/* .
+          rm -rf FitGlass
+          rm -f FitGlass-project.tar.gz
+          rm -f .github/workflows/unpack.yml
       - name: Commit
         run: |
           git config user.name "github-actions[bot]"
